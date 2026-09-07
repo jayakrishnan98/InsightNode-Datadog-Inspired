@@ -300,7 +300,3 @@ Screenshots: [docs/screenshots/README.md](docs/screenshots/README.md)
 **Architecture:** [docs/phase-7-architecture.md](docs/phase-7-architecture.md)
 
 ---
-
-## License
-
-Learning project — no license specified.
